@@ -1,28 +1,28 @@
 class AorgServer < Formula
   desc "No-code appliance and control-plane host for auto-org"
   homepage "https://danielgerlag.github.io/auto-org/"
-  version "0.1.0-preview.11"
+  version "0.1.0-preview.12"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/danielgerlag/auto-org/releases/download/v0.1.0-preview.11/aorg-server-osx-arm64.tar.gz"
-      sha256 "4ec67233ec9fecdd128b3dd3ace242318949049a86068b452099086cd5b9d969"
+      url "https://github.com/danielgerlag/auto-org/releases/download/v0.1.0-preview.12/aorg-server-osx-arm64.tar.gz"
+      sha256 "80ad9661b2c8717ee31543e584fb8cb891baf48950512609b40d9bb476ddbff7"
     end
     on_intel do
-      url "https://github.com/danielgerlag/auto-org/releases/download/v0.1.0-preview.11/aorg-server-osx-x64.tar.gz"
-      sha256 "ba91ea96915cc8eb4a636af2b9c56c231f8e39ef12f98c2e01343086e679013d"
+      url "https://github.com/danielgerlag/auto-org/releases/download/v0.1.0-preview.12/aorg-server-osx-x64.tar.gz"
+      sha256 "c60422f2d9105713a68740afaa2fae93a7a5462b2381d9d44e5ab09b4e6cb261"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/danielgerlag/auto-org/releases/download/v0.1.0-preview.11/aorg-server-linux-arm64.tar.gz"
-      sha256 "ba1054496ecc8776d6c5d9dacfef54b26c8200a94fb4a9b1f67528ddd93235f2"
+      url "https://github.com/danielgerlag/auto-org/releases/download/v0.1.0-preview.12/aorg-server-linux-arm64.tar.gz"
+      sha256 "1b79986022c7456c43df90ac17de38710d2c1cf25328ffd6bbc3e5c0bae12bcc"
     end
     on_intel do
-      url "https://github.com/danielgerlag/auto-org/releases/download/v0.1.0-preview.11/aorg-server-linux-x64.tar.gz"
-      sha256 "9210ab0f2e35fabecac4b65b7fab1c0e22ee24941630644f147e74725df6ffec"
+      url "https://github.com/danielgerlag/auto-org/releases/download/v0.1.0-preview.12/aorg-server-linux-x64.tar.gz"
+      sha256 "b17c98b7e548131ff0e954ff3a806c35e287edc17907f72eaac81dc7cfba645d"
     end
   end
 
